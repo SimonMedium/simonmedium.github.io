@@ -16,28 +16,16 @@
     }))
     .sort((a, b) => a.parsedDate - b.parsedDate);
 
-  const futureEvents = allEvents.filter((event) => event.parsedDate >= today);
-
-  const serviceMonthKeys = [];
-  futureEvents.forEach((event) => {
-    if (event.kind === "message") return;
-    const key = monthKey(event.parsedDate);
-    if (!serviceMonthKeys.includes(key)) serviceMonthKeys.push(key);
-  });
-
-  let visibleMonthKeys = serviceMonthKeys.slice(0, 3);
-
-  const currentMonthKey = monthKey(today);
-  const hasFutureMessageThisMonth = futureEvents.some(
-    (event) => event.kind === "message" && monthKey(event.parsedDate) === currentMonthKey
+  // Only show this calendar month and the following two calendar months.
+  // Never skip an empty month to display a booking from further ahead.
+  const visibleMonthKeys = Array.from({ length: 3 }, (_, offset) =>
+    monthKey(new Date(today.getFullYear(), today.getMonth() + offset, 1))
   );
 
-  if (hasFutureMessageThisMonth && !visibleMonthKeys.includes(currentMonthKey)) {
-    visibleMonthKeys = [currentMonthKey, ...visibleMonthKeys].slice(0, 3);
-  }
-
-  const events = futureEvents.filter((event) =>
-    visibleMonthKeys.includes(monthKey(event.parsedDate))
+  const events = allEvents.filter(
+    (event) =>
+      event.parsedDate >= today &&
+      visibleMonthKeys.includes(monthKey(event.parsedDate))
   );
 
   if (!events.length) {
