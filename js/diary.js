@@ -34,6 +34,11 @@ const diary = [
   {date:"2027-01-01",time:"",venue:"Happy New Year 🎉",location:"",type:"New Year",status:"upcoming",kind:"message",message:"A new year doesn’t mean we have to have everything figured out. Just keep moving forward, keep learning and trust where your path takes you. Here’s to a year of kindness, growth and new beginnings. 💜"},
   {date:"2027-01-20",time:"7:15pm",venue:"Philadelphia SNU Spiritualist Church",location:"",type:"Night of Mediumship",status:"upcoming"},
   {date:"2027-01-24",time:"6:30pm",venue:"Chichester Christian Spiritualist Church",location:"South Shields",type:"Divine Service",status:"upcoming"},
-  {date:"2027-01-27",time:"7:00pm",venue:"Spiritualist Friendship Centre, Horden",location:"Horden",type:"Night of Mediumship",status:"upcoming"}
+  {date:"2027-01-27",time:"7:00pm",venue:"Spiritualist Friendship Centre, Horden",location:"Horden",type:"Night of Mediumship",status:"upcoming"},
+  {date:"2027-02-01",time:"7:30pm",venue:"Birtley Spiritualist Church",location:"Birtley",type:"Divine Service",status:"upcoming"},
+  {date:"2027-02-09",time:"7:15pm",venue:"Birtley Spiritualist Centre",location:"Birtley Communal Lounge",type:"Night of Mediumship",status:"upcoming"},
+  {date:"2027-02-14",time:"6:30pm",venue:"Darlington Spiritualist Church",location:"Darlington",type:"Divine Service",status:"upcoming"},
+  {date:"2027-02-21",time:"6:30pm",venue:"Billingham Spiritualist Church SNU",location:"Billingham",type:"Divine Service",status:"upcoming"},
+  {date:"2027-02-24",time:"7:15pm",venue:"Newcastle Spiritual Evidence Society",location:"Newcastle upon Tyne",type:"Night of Mediumship",status:"upcoming"}
 ];
 window.diary = diary;
