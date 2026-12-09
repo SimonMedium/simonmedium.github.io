@@ -51,7 +51,7 @@
     if (type === "Open Circle") return "service-circle";
     if (type === "Night of Mediumship") return "service-mediumship";
     if (type === "Divine Service") return "service-divine";
-    if (["Halloween Special", "Christmas", "New Year"].includes(type)) return "service-special";
+    if (["Special", "Halloween Special", "Christmas", "New Year"].includes(type)) return "service-special";
     return "service-standard";
   };
 
